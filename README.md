@@ -4,6 +4,10 @@ A small Node.js app for building a voice agent as a graph on your own platform.
 The React Flow canvas edits the same public graph format the Mirai API accepts.
 An Express server keeps your workspace key out of the browser.
 
+Made for [Voice Infra by Mirai Minds](https://voice.miraiminds.co), AI phone agents
+for Indian businesses. The graph format is in the
+[node-based agents docs](https://docs.miraiminds.co/v2/node-agents).
+
 [Read the cookbook](docs/cookbook.md) for the API requests and integration details.
 
 ## Run it
